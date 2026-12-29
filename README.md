@@ -1,8 +1,8 @@
 # homebrew-lyrimuse
 
-Homebrew Cask tap for [Lyrimuse](https://github.com/Yudaotor/lyrimuse), a
-menu-bar app that shows real-time, word-synced desktop lyrics for Apple Music
-or QQ Music on macOS.
+Homebrew Cask tap for [Lyrimuse](https://github.com/Yudaotor/lyrimuse), a macOS
+menu-bar app that shows real-time, word-synced desktop lyrics for Apple Music,
+Spotify, Amazon Music, YouTube Music and many other players.
 
 ```bash
 brew install --cask yudaotor/lyrimuse/lyrimuse
